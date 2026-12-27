@@ -3,9 +3,9 @@
     "GenerationSoftware": {
       "Vendor": "KiCad",
       "Application": "Pcbnew",
-      "Version": "7.0.5"
+      "Version": "10.0.9"
     },
-    "CreationDate": "2025-08-20T16:29:09-04:00"
+    "CreationDate": "2026-12-27T14:39:02-07:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
@@ -42,6 +42,36 @@
       "Path": "PrawnDO_Breakout_Connectorized-B_Cu.gbr",
       "FileFunction": "Copper,L2,Bot",
       "FilePolarity": "Positive"
+    },
+    {
+      "Path": "PrawnDO_Breakout_Connectorized-F_Paste.gbr",
+      "FileFunction": "SolderPaste,Top",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "PrawnDO_Breakout_Connectorized-B_Paste.gbr",
+      "FileFunction": "SolderPaste,Bot",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "PrawnDO_Breakout_Connectorized-F_Silkscreen.gbr",
+      "FileFunction": "Legend,Top",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "PrawnDO_Breakout_Connectorized-B_Silkscreen.gbr",
+      "FileFunction": "Legend,Bot",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "PrawnDO_Breakout_Connectorized-F_Mask.gbr",
+      "FileFunction": "SolderMask,Top",
+      "FilePolarity": "Negative"
+    },
+    {
+      "Path": "PrawnDO_Breakout_Connectorized-B_Mask.gbr",
+      "FileFunction": "SolderMask,Bot",
+      "FilePolarity": "Negative"
     },
     {
       "Path": "PrawnDO_Breakout_Connectorized-Edge_Cuts.gbr",
